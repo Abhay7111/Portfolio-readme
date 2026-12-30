@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from "react";
+  import { useEffect, useRef, useState } from "react";
 import { toggleTheme } from "../theme";
 import { Helmet } from "react-helmet";
 import { GetData, GetLearningData } from "./Data/Project.data";
@@ -279,7 +279,7 @@ function Home() {
             )}
           </span>
         </div>
-        <p className="text-sm opacity-75 dark:text-zinc-300 ">
+        <p className="text-sm opacity-75 dark:text-zinc-300 p-3">
           {items.description}
         </p>
         <span className="flex items-center gap-x-3 gap-y-1 opacity-85 font-medium flex-wrap text-sm dark:text-zinc-500">
